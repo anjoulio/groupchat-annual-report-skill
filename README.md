@@ -2,6 +2,18 @@
 
 从引导解密自己的微信聊天数据开始，把群聊全年记录做成每人一份的年度总结网页：模拟聊天界面点一下出一段，年度关键词、凌晨话题、表情包榜、人格小人一应俱全。
 
+**▶ 在线试玩（演示版）：https://anjoulio.github.io/groupchat-annual-report-skill/** 打开输入名字发送，点一下出一段。
+
+## 实机截图
+
+演示数据为虚构人物，界面是真实程序跑出来的截图（小米 17 机身框）。
+
+| 模拟群聊钩子 | 年度成绩单 | 凌晨话题 |
+|---|---|---|
+| ![模拟群聊](assets/screenshots/01-chat-hook.jpg) | ![成绩单](assets/screenshots/02-report-card.jpg) | ![凌晨话题](assets/screenshots/03-midnight.jpg) |
+| **表情包 Top 5** | **名场面回溯** | **收官寄语** |
+| ![表情包](assets/screenshots/04-stickers.jpg) | ![名场面](assets/screenshots/05-moment.jpg) | ![收官](assets/screenshots/06-finale.jpg) |
+
 **默认环境：一台普通 Windows 电脑（加手机确认登录）就够，不需要 NAS、服务器或域名。** 数据在本机微信目录，产物存本机文件夹；分发默认本地打开 HTML 或打包 zip 逐人发文件，想要链接可用免费静态托管（GitHub Pages / Cloudflare Pages 等，随机不可猜路径）。
 
 ## 五组流程

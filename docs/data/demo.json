@@ -1,0 +1,920 @@
+{
+ "period": "2026",
+ "total_messages": 68420,
+ "people": {
+  "tuanzi": {
+   "key": "tuanzi",
+   "name": "团子",
+   "total": 4321,
+   "rank": 5,
+   "share": 6.32,
+   "active_days": 268,
+   "active_share": 73.4,
+   "streak": {
+    "days": 31,
+    "start": "2026-07-01",
+    "end": "2026-07-31"
+   },
+   "silence": {
+    "gap_days": 6,
+    "inactive_days": 5,
+    "from_date": "2026-03-02",
+    "to_date": "2026-03-08",
+    "return_first": {
+     "datetime": "2026-03-08 21:14",
+     "text": "好家伙，我回来了",
+     "type": "text",
+     "truncated": false
+    }
+   },
+   "daily_peak": {
+    "date": "2026-08-14",
+    "count": 186,
+    "group_total_that_day": 2140,
+    "share_pct": 8.69,
+    "rank_that_day": 2
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 210
+    },
+    {
+     "month": "2026-02",
+     "count": 260
+    },
+    {
+     "month": "2026-03",
+     "count": 330
+    },
+    {
+     "month": "2026-04",
+     "count": 360
+    },
+    {
+     "month": "2026-05",
+     "count": 390
+    },
+    {
+     "month": "2026-06",
+     "count": 420
+    },
+    {
+     "month": "2026-07",
+     "count": 455
+    },
+    {
+     "month": "2026-08",
+     "count": 430
+    },
+    {
+     "month": "2026-09",
+     "count": 380
+    },
+    {
+     "month": "2026-10",
+     "count": 350
+    },
+    {
+     "month": "2026-11",
+     "count": 360
+    },
+    {
+     "month": "2026-12",
+     "count": 376
+    }
+   ],
+   "hours": [
+    388,
+    246,
+    132,
+    54,
+    28,
+    18,
+    22,
+    35,
+    58,
+    74,
+    96,
+    118,
+    142,
+    128,
+    116,
+    124,
+    138,
+    166,
+    214,
+    268,
+    322,
+    386,
+    492,
+    556
+   ],
+   "weekday": [
+    612,
+    548,
+    590,
+    601,
+    742,
+    688,
+    540
+   ],
+   "matrix": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "night": 866,
+   "peak_hour": {
+    "hour": 23,
+    "count": 556
+   },
+   "text": {
+    "count": 3410,
+    "chars": 23870,
+    "avg_len": 7.0,
+    "single_char_count": 96,
+    "single_question_count": 23,
+    "question_marks": 96,
+    "exclamation_marks": 188
+   },
+   "haha": {
+    "whole_msg_count": 142,
+    "longest_ha_in_whole": 18,
+    "longest_ha_anywhere": 18
+   },
+   "types": {
+    "text": 3410,
+    "image": 298,
+    "emoji": 486,
+    "voice": 41,
+    "video": 38,
+    "quote": 48,
+    "other": 0,
+    "system": 0
+   },
+   "first": {
+    "before": [
+     {
+      "time": "2026-01-01 00:03",
+      "sender": "阿哲",
+      "type": "text",
+      "text": "新年快乐，今年也一起吃夜宵"
+     },
+     {
+      "time": "2026-01-01 00:04",
+      "sender": "柠檬",
+      "type": "text",
+      "text": "哈哈哈哈哈跨年了"
+     }
+    ],
+    "self": {
+     "time": "2026-01-01 00:05",
+     "sender": "团子",
+     "type": "text",
+     "text": "好家伙，新年第一句先许愿：今年少熬夜"
+    },
+    "after": [
+     {
+      "time": "2026-01-01 00:06",
+      "sender": "老白",
+      "type": "text",
+      "text": "这愿望我替你记下了"
+     },
+     {
+      "time": "2026-01-01 00:07",
+      "sender": "团子",
+      "type": "text",
+      "text": "记吧，反正我也做不到"
+     }
+    ],
+    "event": "跨年夜零点，团子许愿今年少熬夜，老白当场记账。后来这一年他凌晨发了八百多条，愿望完成度为负。"
+   },
+   "last": {
+    "before": [
+     {
+      "time": "2026-12-20 23:41",
+      "sender": "柠檬",
+      "type": "text",
+      "text": "今年就快聊完了"
+     }
+    ],
+    "self": {
+     "time": "2026-12-20 23:42",
+     "sender": "团子",
+     "type": "text",
+     "text": "好家伙，明年继续，周五吃啥见"
+    },
+    "after": [
+     {
+      "time": "2026-12-20 23:43",
+      "sender": "阿哲",
+      "type": "text",
+      "text": "先把今晚的鸡翅吃完"
+     }
+    ],
+    "event": "年末夜聊，团子约明年继续，老白惦记鸡翅。"
+   },
+   "peak_day": {
+    "date": "2026-08-14",
+    "count": 186,
+    "group_total": 2140,
+    "keywords": [
+     {
+      "word": "鸡翅",
+      "messages": 24
+     },
+     {
+      "word": "好家伙",
+      "messages": 19
+     },
+     {
+      "word": "空气炸锅",
+      "messages": 16
+     },
+     {
+      "word": "周五",
+      "messages": 12
+     }
+    ],
+    "representative": [
+     {
+      "time": "2026-08-14 23:12",
+      "sender": "团子",
+      "type": "text",
+      "text": "好家伙，鸡翅腌好了"
+     }
+    ],
+    "group_sample": [
+     {
+      "time": "2026-08-14 22:58",
+      "sender": "阿哲",
+      "type": "text",
+      "text": "周五吃啥，投票开始"
+     },
+     {
+      "time": "2026-08-14 23:01",
+      "sender": "柠檬",
+      "type": "text",
+      "text": "哈哈哈哈哈又是鸡翅"
+     },
+     {
+      "time": "2026-08-14 23:05",
+      "sender": "团子",
+      "type": "text",
+      "text": "鸡翅！空气炸锅都买了不用吗"
+     },
+     {
+      "time": "2026-08-14 23:09",
+      "sender": "老白",
+      "type": "text",
+      "text": "180度到底几分钟，说清楚"
+     },
+     {
+      "time": "2026-08-14 23:12",
+      "sender": "团子",
+      "type": "text",
+      "text": "好家伙，鸡翅腌好了"
+     },
+     {
+      "time": "2026-08-14 23:15",
+      "sender": "可乐",
+      "type": "text",
+      "text": "我带可乐，你们带嘴"
+     },
+     {
+      "time": "2026-08-14 23:20",
+      "sender": "团子",
+      "type": "text",
+      "text": "睡了，明天见分晓"
+     },
+     {
+      "time": "2026-08-14 23:47",
+      "sender": "团子",
+      "type": "text",
+      "text": "等一下，鸡翅要翻面吗"
+     }
+    ],
+    "event": "周五夜里投票吃啥，团子力推空气炸锅鸡翅，说完睡了，半小时后回来问要不要翻面，全群陪他研究到凌晨。"
+   },
+   "peak_month": {
+    "month": "2026-07",
+    "count": 455,
+    "keywords": [
+     {
+      "word": "好家伙",
+      "messages": 14
+     },
+     {
+      "word": "鸡翅",
+      "messages": 11
+     },
+     {
+      "word": "晚安",
+      "messages": 9
+     },
+     {
+      "word": "猫",
+      "messages": 8
+     }
+    ]
+   },
+   "topics": [
+    {
+     "topic": "吃喝",
+     "messages": 186,
+     "share": 5.45,
+     "kw": [
+      "鸡翅",
+      "夜宵",
+      "火锅"
+     ],
+     "evidence": [
+      {
+       "text": "空气炸锅炸鸡翅，180度到底几分钟？",
+       "time": "2026-08-14 23:47"
+      },
+      {
+       "text": "夜宵不吃鸡翅，等于没吃",
+       "time": "2026-09-03 00:18"
+      }
+     ]
+    },
+    {
+     "topic": "猫狗宠物",
+     "messages": 121,
+     "share": 3.55,
+     "kw": [
+      "猫",
+      "主子"
+     ],
+     "evidence": [
+      {
+       "text": "我家猫又把杯子推下桌了，它故意的",
+       "time": "2026-06-11 22:31"
+      }
+     ]
+    },
+    {
+     "topic": "工作学习",
+     "messages": 98,
+     "share": 2.87,
+     "kw": [
+      "开会",
+      "摸鱼"
+     ],
+     "evidence": [
+      {
+       "text": "开了一天会，晚上必须吃点好的补回来",
+       "time": "2026-05-19 20:02"
+      }
+     ]
+    },
+    {
+     "topic": "影视动漫",
+     "messages": 76,
+     "share": 2.23,
+     "kw": [
+      "追剧"
+     ],
+     "evidence": [
+      {
+       "text": "这剧看到凌晨两点，停不下来",
+       "time": "2026-10-02 01:36"
+      }
+     ]
+    },
+    {
+     "topic": "音乐",
+     "messages": 54,
+     "share": 1.58,
+     "kw": [
+      "歌单"
+     ],
+     "evidence": [
+      {
+       "text": "深夜歌单更新了，适合配鸡翅",
+       "time": "2026-07-22 23:58"
+      }
+     ]
+    },
+    {
+     "topic": "钱与消费",
+     "messages": 41,
+     "share": 1.2,
+     "kw": [
+      "打折"
+     ],
+     "evidence": [
+      {
+       "text": "空气炸锅打折，不买对不起自己",
+       "time": "2026-08-01 21:20"
+      }
+     ]
+    }
+   ],
+   "cat_dog": {
+    "cat_mentions": 94,
+    "dog_mentions": 38,
+    "image_total": 298,
+    "cat_images": 61,
+    "dog_images": 17
+   },
+   "stickers": {
+    "total": 486,
+    "distinct": 73,
+    "top5": [
+     {
+      "count": 64,
+      "file": "assets/stickers/tuanzi-1.jpg",
+      "desc": "",
+      "first": "2026-01-05",
+      "last": "2026-12-18"
+     },
+     {
+      "count": 51,
+      "file": "assets/stickers/tuanzi-2.jpg",
+      "desc": "",
+      "first": "2026-01-05",
+      "last": "2026-12-18"
+     },
+     {
+      "count": 43,
+      "file": "assets/stickers/tuanzi-3.jpg",
+      "desc": "",
+      "first": "2026-01-05",
+      "last": "2026-12-18"
+     },
+     {
+      "count": 37,
+      "file": "assets/stickers/tuanzi-4.jpg",
+      "desc": "",
+      "first": "2026-01-05",
+      "last": "2026-12-18"
+     },
+     {
+      "count": 29,
+      "file": "assets/stickers/tuanzi-5.jpg",
+      "desc": "",
+      "first": "2026-01-05",
+      "last": "2026-12-18"
+     }
+    ]
+   },
+   "longest_ha": {
+    "ha_count": 18,
+    "context": {
+     "before": [
+      {
+       "time": "2026-08-14 23:30",
+       "sender": "柠檬",
+       "type": "text",
+       "text": "鸡翅翻面翻到地上去了"
+      }
+     ],
+     "self": {
+      "time": "2026-08-14 23:31",
+      "sender": "团子",
+      "type": "text",
+      "text": "哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈"
+     },
+     "after": [
+      {
+       "time": "2026-08-14 23:32",
+       "sender": "阿哲",
+       "type": "text",
+       "text": "笑这么大声，鸡翅听见了"
+      }
+     ]
+    },
+    "event": "鸡翅翻面事故现场，团子笑出全年最长一串哈。"
+   },
+   "partners": [
+    {
+     "name": "阿哲",
+     "total": 1108,
+     "i_after_them": 548,
+     "they_after_me": 560,
+     "key": "azhe"
+    },
+    {
+     "name": "柠檬",
+     "total": 964,
+     "i_after_them": 471,
+     "they_after_me": 493,
+     "key": "ningmeng"
+    },
+    {
+     "name": "老白",
+     "total": 812,
+     "i_after_them": 402,
+     "they_after_me": 410,
+     "key": "laobai"
+    }
+   ],
+   "goodnight": {
+    "count": 47,
+    "continued_within_2h": 39,
+    "max_continue_minutes": 118.0
+   },
+   "self_talk": {
+    "count": 12,
+    "date": "2026-08-14"
+   },
+   "break_silence": {
+    "count": 34,
+    "max_gap_hours": 26.0
+   },
+   "daily_first": 38,
+   "daily_last": 96,
+   "distinctive": [
+    {
+     "word": "好家伙",
+     "messages": 88
+    },
+    {
+     "word": "鸡翅",
+     "messages": 31
+    },
+    {
+     "word": "空气炸锅",
+     "messages": 16
+    }
+   ],
+   "short": [
+    {
+     "text": "好家伙",
+     "count": 88
+    },
+    {
+     "text": "睡了",
+     "count": 47
+    },
+    {
+     "text": "哈哈哈",
+     "count": 39
+    },
+    {
+     "text": "？",
+     "count": 23
+    },
+    {
+     "text": "晚安",
+     "count": 21
+    }
+   ],
+   "phrases": {
+    "好家伙": {
+     "messages": 88,
+     "occurrences": 88
+    },
+    "睡了": {
+     "messages": 47,
+     "occurrences": 47
+    },
+    "笑死": {
+     "messages": 38,
+     "occurrences": 38
+    },
+    "卧槽": {
+     "messages": 12,
+     "occurrences": 12
+    }
+   },
+   "night_info": {
+    "total": 866,
+    "share": 20.04,
+    "label": "夜猫子",
+    "read": "",
+    "cats": [],
+    "quotes": [],
+    "hours": [
+     388,
+     246,
+     132,
+     54,
+     28,
+     18
+    ],
+    "peak_hour": {
+     "hour": 0,
+     "count": 388
+    },
+    "after2": 232,
+    "deep": 100,
+    "active_nights": 164,
+    "rank_total": 2,
+    "rank_share": 1,
+    "crave": 86,
+    "emo": 3,
+    "laugh": 44,
+    "text_total": 690,
+    "cats2": [
+     {
+      "key": "food",
+      "label": "吃喝",
+      "count": 86,
+      "pct": 12.46,
+      "rank": 1,
+      "quotes": [
+       {
+        "time": "2026-08-15 00:12",
+        "text": "空气炸锅炸鸡翅，180度到底几分钟？",
+        "matched": [
+         "鸡翅"
+        ]
+       }
+      ]
+     },
+     {
+      "key": "laugh",
+      "label": "哈哈",
+      "count": 44,
+      "pct": 6.38,
+      "rank": 2,
+      "quotes": [
+       {
+        "time": "2026-08-15 00:20",
+        "text": "哈哈哈哈哈鸡翅好了",
+        "matched": [
+         "哈哈"
+        ]
+       }
+      ]
+     },
+     {
+      "key": "catdog",
+      "label": "猫狗",
+      "count": 29,
+      "pct": 4.2,
+      "rank": 2,
+      "quotes": [
+       {
+        "time": "2026-09-02 00:41",
+        "text": "猫盯着鸡翅看了十分钟了",
+        "matched": [
+         "猫"
+        ]
+       }
+      ]
+     },
+     {
+      "key": "screen",
+      "label": "游戏影视",
+      "count": 18,
+      "pct": 2.61,
+      "rank": 3,
+      "quotes": [
+       {
+        "time": "2026-10-02 01:36",
+        "text": "这剧看到凌晨两点，停不下来",
+        "matched": [
+         "剧"
+        ]
+       }
+      ]
+     },
+     {
+      "key": "emo_insomnia",
+      "label": "emo/失眠",
+      "count": 3,
+      "pct": 0.43,
+      "rank": 6,
+      "quotes": []
+     }
+    ]
+   },
+   "holiday_info": {
+    "total": 96,
+    "top": {
+     "name": "中秋",
+     "count": 28
+    },
+    "items": [],
+    "items2": [
+     {
+      "name": "除夕",
+      "date": "2026-02-16",
+      "related": 12,
+      "quotes": [
+       {
+        "time": "2026-02-16 23:58",
+        "text": "除夕快乐，饺子吃撑了",
+        "matched": [
+         "除夕"
+        ]
+       }
+      ]
+     },
+     {
+      "name": "中秋",
+      "date": "2026-09-25",
+      "related": 28,
+      "quotes": [
+       {
+        "time": "2026-09-25 21:14",
+        "text": "中秋月亮圆，鸡翅也圆",
+        "matched": [
+         "中秋"
+        ]
+       }
+      ]
+     },
+     {
+      "name": "跨年",
+      "date": "2026-12-31",
+      "related": 9,
+      "quotes": [
+       {
+        "time": "2026-01-01 00:05",
+        "text": "好家伙，新年第一句先许愿：今年少熬夜",
+        "matched": [
+         "新年"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

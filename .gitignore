@@ -40,3 +40,9 @@ Thumbs.db
 .vscode/
 .idea/
 __pycache__/
+
+# Demo assets intentionally committed (fictional data only)
+!assets/screenshots/*.jpg
+!docs/**/*.jpg
+!docs/**/*.png
+!docs/data/demo.json
