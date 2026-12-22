@@ -1,9 +1,9 @@
 ---
 name: groupchat-annual-report
-description: 从引导解密自己的微信聊天数据开始，把一个群聊（微信/QQ/Telegram/Discord 等）的全年聊天记录做成每人一份的年度报告网页：模拟聊天界面点一下出一段、专属链接每人一链、数据按人拆分。含引导解密、数据统计、人格匹配、页面生成、部署分发五组流程。当用户要做群聊年终总结/年度报告/群像报告、给群友每人生成一份专属报告、解密导出自己的微信聊天记录做分析、或复刻这类报告时使用。
+description: 微信群聊年终总结 / WeChat group chat annual report (year in review) skill. 从引导解密自己的微信聊天数据（guided WeChat database decryption, decrypt WeChat chat history）开始，把群聊全年记录做成每人一份的年度报告网页（annual report / year-in-review page）：模拟聊天界面点一下出一段、专属链接每人一链、数据按人拆分。含引导解密、聊天记录统计（chat statistics）、人格匹配与人格小人卡（persona matching, persona card）、页面生成、部署分发五组流程。Use when the user wants a WeChat/group chat annual report or year in review, a personal report page for each group member, to decrypt/export their own WeChat chat history for analysis, or to replicate this kind of report. 当用户要做群聊年终总结/年度报告/群像报告、给群友每人生成一份专属报告、解密导出自己的微信聊天记录做分析时使用。
 ---
 
-# 群聊年度报告（Groupchat Annual Report）
+# 微信群聊年终总结 Skill | WeChat Group Chat Annual Report Skill
 
 把一年的群聊记录，做成**每人打开链接就看到自己那份**的报告：整个页面是一个模拟聊天界面（微信式），点一下出现一段，像有人在群里跟你复盘这一年。不是数据大屏，不是长图文——是聊天流里的卡片、气泡、伪截图和彩蛋。
 

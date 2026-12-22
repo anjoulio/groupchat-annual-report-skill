@@ -1,6 +1,8 @@
-# 群聊年度报告 Skill（groupchat-annual-report）
+# 微信群聊年终总结 Skill | WeChat Group Chat Annual Report Skill
 
 从引导解密自己的微信聊天数据开始，把群聊全年记录做成每人一份的年度总结网页：模拟聊天界面点一下出一段，年度关键词、凌晨话题、表情包榜、人格小人一应俱全。
+
+An AI agent skill (for Muse / Muse and similar tools) that turns a year of WeChat group chat history into a personal annual report page for each friend — guided WeChat database decryption, chat statistics, persona matching with illustrated persona cards, and a tap-to-reveal chat-style web page. No NAS or server needed; a plain Windows PC is enough.
 
 **▶ 在线试玩（演示版）：https://anjoulio.github.io/groupchat-annual-report-skill/** 打开输入名字发送，点一下出一段。
 
