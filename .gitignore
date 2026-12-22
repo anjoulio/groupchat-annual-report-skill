@@ -1,0 +1,42 @@
+# Keys and secrets - never commit
+*.key
+*.pem
+*.secret
+*secret*
+*token*
+*password*
+.env
+.env.*
+
+# Decrypted data and chat exports - never commit
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+decrypted/
+plain/
+snapshot/
+archive*/
+export*/
+data/*.json
+!templates/data-schema.example.json
+
+# Generated reports and distribution artifacts
+output/
+dist/
+site/
+*.zip
+links*.md
+*qrcode*
+*.png
+*.jpg
+*.jpeg
+*.mp4
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/

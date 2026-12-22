@@ -1,0 +1,183 @@
+{
+  "_easterEggsNote": "彩蛋自由发挥、不做范式统计；言简意赅，不标出处、不解释梗。",
+  "_festivalsNote": "只收录确有节日内容的节日；没有就整段不输出。",
+  "_note": "单人数据 schema 示例，全部为假数据。字段可增删（见 references/01 的指标插槽）；框死规则：0 次项不输出字段、判语带 evidence、只含本人数据与群级聚合、禁用名零出现。页面按字段存在与否渲染对应段/卡。",
+  "_specialCardNote": "专项深化卡为自定义插槽：kind 可换（pet/game/photo…），无强特征就不输出。",
+  "_wordcloudNote": "已剔除 @ 名、系统词、停用词；混入 @ 名即 bug。素材类型可换（如口头禅榜），结构保持 word+count。",
+  "buddy": {
+    "_note": "只给搭子显示名/头像与互动计数，不含对方明细数据。",
+    "avatar": "img/member-b/avatar.jpg",
+    "displayName": "成员乙",
+    "evidence": "互相回复与 @ 共 926 次，为全群最高搭子组合",
+    "interactions": 926
+  },
+  "closing": {
+    "_note": "结尾段文案，语气随全局损/暖开关调整。",
+    "line": "明年群里见。"
+  },
+  "cover": {
+    "_note": "封面年度关键词，每个词必须带计数论据（框死）。",
+    "keywords": [
+      {
+        "count": 412,
+        "evidence": "今年共发出 412 个问号",
+        "word": "问号"
+      },
+      {
+        "count": 268,
+        "evidence": "凌晨 0–5 点发言 268 条",
+        "word": "凌晨"
+      },
+      {
+        "count": 193,
+        "evidence": "笑出声 193 次",
+        "word": "哈哈哈"
+      }
+    ]
+  },
+  "easterEggs": [
+    {
+      "icon": "assets/icons/dog.png",
+      "text": "更喜欢狗是吗？"
+    },
+    {
+      "text": "全群只有你说过「（示例专属梗词）」"
+    }
+  ],
+  "festivals": [
+    {
+      "messages": 12,
+      "name": "中秋",
+      "quote": "（示例节日原话）"
+    }
+  ],
+  "member": {
+    "_note": "id 为内部稳定标识；专属链接 slug 另行随机生成，不用 id/姓名。displayName 可允许成员自选（存浏览器本地）。",
+    "avatar": "img/member-a/avatar.jpg",
+    "displayName": "成员甲",
+    "id": "member-a"
+  },
+  "nightOwl": {
+    "_note": "凌晨按话题给依据，不做单纯二分标签（框死）；无凌晨发言则整段不输出。",
+    "messages": 268,
+    "quote": "（示例凌晨原话）",
+    "topics": [
+      {
+        "count": 74,
+        "topic": "夜宵"
+      },
+      {
+        "count": 61,
+        "topic": "游戏"
+      },
+      {
+        "count": 45,
+        "topic": "工作吐槽"
+      }
+    ]
+  },
+  "period": {
+    "from": "2026-01-01",
+    "label": "2026 年度",
+    "to": "2026-12-31"
+  },
+  "persona": {
+    "_note": "由 ② 匹配写回；一人一特质不撞车，evidence 必填。",
+    "evidence": [
+      "今年发了 412 个问号，占发言的 7.9%，群内第一",
+      "代表原话：「真的假的？？？」"
+    ],
+    "id": "question-mark",
+    "image": "assets/persona/question-mark.png",
+    "name": "问号人",
+    "tagline": "你的问号比句号多，群史学家都困惑。",
+    "trait": "万事先打问号，疑问句是他的标点人格"
+  },
+  "quotes": [
+    {
+      "context": "起因一句、群反应一句——名场面须带前因后果",
+      "date": "2026-08-15",
+      "reactions": 23,
+      "text": "（示例金句原文）"
+    }
+  ],
+  "schemaVersion": 1,
+  "specialCard": {
+    "count": 132,
+    "evidence": "提到猫 132 次（已剔除昵称含「猫」的成员），晒图 47 张",
+    "images": [
+      "img/member-a/pet-01.jpg"
+    ],
+    "kind": "pet",
+    "title": "今年的猫"
+  },
+  "stats": {
+    "_note": "hourly 为 24 小时分布，页面一行呈现。某项为 0 时删字段、不写 0。",
+    "activeDays": 301,
+    "avgChars": 14.6,
+    "groupTotalMessages": 68420,
+    "hourly": [
+      42,
+      18,
+      6,
+      2,
+      1,
+      3,
+      12,
+      38,
+      96,
+      210,
+      340,
+      402,
+      388,
+      350,
+      410,
+      455,
+      430,
+      398,
+      520,
+      610,
+      705,
+      688,
+      540,
+      260
+    ],
+    "longestMessage": {
+      "chars": 486,
+      "date": "2026-05-20",
+      "text": "（示例长消息原文）"
+    },
+    "rankInGroup": 3,
+    "totalMessages": 5231
+  },
+  "stickers": {
+    "_note": "显真图 + 次数 + 首次出现；不写解读含义文案（框死）。",
+    "favorites": [
+      {
+        "count": 58,
+        "firstSeen": "2026-01-03",
+        "src": "img/member-a/sticker-01.png"
+      },
+      {
+        "count": 41,
+        "firstSeen": "2026-02-14",
+        "src": "img/member-a/sticker-02.gif"
+      }
+    ],
+    "total": 640
+  },
+  "wordcloud": [
+    {
+      "count": 193,
+      "word": "哈哈哈"
+    },
+    {
+      "count": 87,
+      "word": "真的假的"
+    },
+    {
+      "count": 64,
+      "word": "下次一定"
+    }
+  ]
+}
