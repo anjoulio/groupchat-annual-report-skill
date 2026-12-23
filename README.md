@@ -44,4 +44,4 @@ An AI agent skill (for Muse / Muse and similar tools) that turns a year of WeCha
 
 ## License
 
-MIT，见 [LICENSE](LICENSE)。
+GPL-3.0，见 [LICENSE](LICENSE)。
